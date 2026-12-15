@@ -112,14 +112,16 @@ Müzik dosyasını değiştirmek için `src/config.js` içindeki `musicByEvent` 
 
 ## QR ve fotoğraf paylaşımı
 
-Bu site statik bir projedir. Bu nedenle doğrudan sunucu üzerinden dosya yükleme yapılmaz. Bunun yerine Google Drive paylaşımlı klasör kullanılır.
+Misafirler siteden fotoğraf yükleyebilir (Google hesabı gerekmez). Cloudflare **Pages Function** (`/api/upload`) dosyaları sizin **Google Drive** klasörüne yazar.
 
-İşleyiş:
+Kurulum adımları: [docs/FOTO-YUKLEME.md](docs/FOTO-YUKLEME.md)
 
-1. Google Drive'da bir klasör oluşturun.
-2. Klasörü herkese açın ve paylaşım linkini alın.
-3. Linki `src/config.js` içindeki `driveFolderUrl` alanına ekleyin.
-4. `public/qr/drive.png` dosyasını güncelleyerek QR kodu değiştirin.
+Özet:
+
+1. Google Cloud’da servis hesabı + Drive API.
+2. Drive klasörünü servis hesabı e-postasıyla **Düzenleyici** paylaşın.
+3. Cloudflare Pages ortam değişkenleri: `DRIVE_FOLDER_ID`, `GOOGLE_SERVICE_ACCOUNT_JSON`.
+4. Albüm linki için `driveFolderUrl` ve `public/qr/drive.png` (isteğe bağlı).
 
 ## SEO ve paylaşım
 

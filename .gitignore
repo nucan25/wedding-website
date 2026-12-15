@@ -11,6 +11,8 @@ node_modules
 dist
 dist-ssr
 *.local
+*-service-account*.json
+google-service-account.json
 
 # Editor directories and files
 .vscode/*
