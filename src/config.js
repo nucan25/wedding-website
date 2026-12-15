@@ -185,12 +185,6 @@ const defaultConfig = {
     'TODO: Hikâyemiz kısa bir metin. Bu alanı özel anılarınızla doldurun.',
   story: [
     {
-      year: '2018',
-      title: 'İlk Tanışma',
-      text: 'Karımı çokkkk seviyorummmm.',
-      image: story1,
-    },
-    {
       year: '2021',
       title: 'İlk Yolculuk',
       text: 'Karımı çokkkk seviyorummmm.',
@@ -213,12 +207,6 @@ const defaultConfig = {
     'event-wedding': {
       intro: 'Karımı çokkkk seviyorummmm.',
       items: [
-        {
-          year: '2018',
-          title: 'İlk Tanışma',
-          text: 'Karımı çokkkk seviyorummmm.',
-          image: story1,
-        },
         {
           year: '2021',
           title: 'İlk Yolculuk',
