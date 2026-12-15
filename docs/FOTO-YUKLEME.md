@@ -2,65 +2,101 @@
 
 Misafirler **Google hesabı olmadan** siteden fotoğraf yükler; dosyalar **sizin Google Drive klasörünüze** eklenir.
 
-Teknik özet: Cloudflare **Pages Function** (`/api/upload`) → Google **Drive API** (servis hesabı).
+Teknik özet: Cloudflare **Pages Function** (`/api/upload`) → Google **Drive API**.
 
-## 1. Google Cloud (ücretsiz)
+## Önemli: Kişisel Gmail (@gmail.com)
 
-1. [Google Cloud Console](https://console.cloud.google.com/) → yeni proje (ör. `dugun-fotograf`).
-2. **API’ler ve Hizmetler** → **Kitaplık** → **Google Drive API** → **Etkinleştir**.
-3. **IAM ve Yönetici** → **Hizmet Hesapları** → **Hesap oluştur** (ör. `drive-uploader`).
-4. O hesaba tıkla → **Anahtarlar** → **Anahtar ekle** → **JSON** indir.
-5. JSON dosyasını repoya **koymayın**; sadece Cloudflare’e yapıştıracaksınız.
+**Hizmet hesabı (service account)** kişisel Drive’da dosya yükleyemez:
 
-## 2. Drive klasörünü servis hesabıyla paylaş
+> Service accounts do not have storage quota …
 
-1. İndirdiğiniz JSON içindeki `client_email` alanını kopyalayın (`...@...iam.gserviceaccount.com`).
-2. Drive’da **Düğün** klasörünüze sağ tık → **Paylaş**.
-3. Bu e-postayı **Düzenleyici** olarak ekleyin → **Gönder**.
+Bu yüzden **OAuth refresh token** (kendi Google hesabınız) kullanın. Aşağıdaki **Yöntem A** bunun içindir.
 
-Klasör kimliği (URL’deki kısım):
+Workspace (kurumsal) hesapta isteğe bağlı hizmet hesabı da kullanılabilir (**Yöntem B**).
 
-`https://drive.google.com/drive/folders/BURASI`
+---
 
-Sizde örnek: `17LQjoeVtZhgtTUG-sh0-sXznDqeFZrBB`
+## 0. Drive API
 
-## 3. Cloudflare Pages ortam değişkenleri
+[Google Cloud Console](https://console.cloud.google.com/) → projeniz (`dugun-fotograf`) → **Google Drive API** → **Etkinleştir**.
 
-Cloudflare → **Workers & Pages** → siteniz → **Settings** → **Environment variables** → **Production** (ve Preview isterseniz):
+Klasör kimliği (URL’de `folders/` sonrası):
+
+`17LQjoeVtZhgtTUG-sh0-sXznDqeFZrBB`
+
+---
+
+## Yöntem A — OAuth (kişisel Gmail, önerilen)
+
+### A1. OAuth onay ekranı
+
+1. **API’ler ve Hizmetler** → **OAuth onay ekranı**.
+2. **Harici** (External) → uygulama adı girin → kendi Gmail’inizi **Test kullanıcısı** olarak ekleyin.
+3. Kaydedin.
+
+### A2. OAuth istemci kimliği
+
+1. **API’ler ve Hizmetler** → **Kimlik bilgileri** → **Kimlik bilgisi oluştur** → **OAuth istemci kimliği**.
+2. Tür: **Masaüstü uygulaması** (Desktop) veya **Web uygulaması**.
+3. **İstemci kimliği** ve **İstemci parolası**nı not alın.
+
+### A3. Refresh token al (OAuth Playground)
+
+1. [OAuth 2.0 Playground](https://developers.google.com/oauthplayground/) açın.
+2. Sağ üst **⚙** → **Use your own OAuth credentials** işaretleyin → Client ID ve Secret yapıştırın.
+3. Sol listede **Drive API v3** → şu kapsamı seçin:  
+   `https://www.googleapis.com/auth/drive.file`
+4. **Authorize APIs** → kendi Google hesabınızla giriş → izin verin.
+5. **Exchange authorization code for tokens** → çıkan **`refresh_token`** değerini kopyalayın (bir kez görünür; saklayın).
+
+### A4. Cloudflare Pages değişkenleri (Production)
 
 | Ad | Değer |
 |----|--------|
-| `DRIVE_FOLDER_ID` | Klasör kimliği (yukarıdaki) |
-| `GOOGLE_SERVICE_ACCOUNT_JSON` | İndirdiğiniz JSON dosyasının **tam metni** (tek satır olarak yapıştırabilirsiniz) |
+| `DRIVE_FOLDER_ID` | `17LQjoeVtZhgtTUG-sh0-sXznDqeFZrBB` |
+| `GOOGLE_CLIENT_ID` | OAuth istemci kimliği |
+| `GOOGLE_CLIENT_SECRET` | OAuth istemci parolası |
+| `GOOGLE_REFRESH_TOKEN` | Playground’dan aldığınız refresh token |
 
-Değişkenleri kaydettikten sonra **yeni bir deploy** tetikleyin (Deployments → Retry deployment veya `git push`).
+`GOOGLE_SERVICE_ACCOUNT_JSON` **artık gerekmez**; Cloudflare’den silebilirsiniz.
 
-## 4. Kontrol
+**Deployments** → **Retry deployment**.
 
-Tarayıcıda açın: `https://SITENIZ.com/api/upload`
+### A5. Kontrol
 
-Beklenen:
+`https://SITENIZ.pages.dev/api/upload`
 
 ```json
-{"configured":true,"maxFileBytes":99614720}
+{"configured":true,"authMode":"oauth","maxFileBytes":99614720}
 ```
 
-`configured: false` ise ortam değişkenleri eksik veya deploy güncel değil.
+---
 
-Sitede **Fotoğraf paylaşımı** bölümünden dosya seçip yükleyin; birkaç saniye sonra Drive klasöründe görünmeli.
+## Yöntem B — Hizmet hesabı (yalnızca Google Workspace / Shared Drive)
 
-## Sınırlar (gerçekçi)
+Kişisel Gmail için kullanmayın.
 
-| Katman | Sınır |
-|--------|--------|
-| Tek istek (Cloudflare) | ~**95 MB** / dosya |
-| Google Drive | Hesabınızdaki **boş depolama alanı** |
-| Ücret | Cloudflare Pages + Drive API kişisel kullanımda genelde **0 ₺** |
+1. Hizmet hesabı + JSON anahtar.
+2. Klasörü `client_email` ile **Düzenleyici** paylaşın **veya** Shared Drive kullanın.
 
-Çok büyük videolar Drive kotanız dahilinde yüklenebilir; tek dosya 95 MB üstündeyse Cloudflare isteği reddeder.
+Cloudflare:
+
+| Ad | Değer |
+|----|--------|
+| `DRIVE_FOLDER_ID` | klasör kimliği |
+| `GOOGLE_SERVICE_ACCOUNT_JSON` | JSON tam metni |
+
+`/api/upload` → `"authMode":"service_account"`
+
+---
 
 ## Sorun giderme
 
-- **403 / insufficient permissions**: Klasör servis hesabı e-postasıyla **Düzenleyici** paylaşılmamış.
-- **Yükleme henüz yapılandırılmamış**: `GOOGLE_SERVICE_ACCOUNT_JSON` veya `DRIVE_FOLDER_ID` yok; deploy yenilenmedi.
-- **Yerel `npm run dev`**: `/api/upload` yalnızca Cloudflare’de çalışır; test için `npm run build` sonrası `npx wrangler pages dev dist` kullanılabilir.
+| Hata | Çözüm |
+|------|--------|
+| Service accounts do not have storage quota | **Yöntem A (OAuth)** kullanın |
+| `configured: false` | Değişken adları ve **Production** ortamı; ardından redeploy |
+| Google OAuth token hatası | Refresh token yenileyin; Client ID/Secret doğru mu |
+| 403 permission | Klasör sizin hesabınızda ve `DRIVE_FOLDER_ID` doğru mu |
+
+Yerel test: `npm run build` → `npx wrangler pages dev dist --binding=...` (gelişmiş).

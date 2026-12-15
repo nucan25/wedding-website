@@ -1,4 +1,4 @@
-import { getGoogleAccessToken } from '../lib/googleAccessToken.js';
+import { getDriveAccessToken, getDriveAuthMode, isDriveAuthConfigured } from '../lib/googleAccessToken.js';
 import { uploadToDriveFolder } from '../lib/driveUpload.js';
 
 /** Cloudflare Workers istek gövdesi üst sınırına yakın (MB) */
@@ -8,10 +8,6 @@ const JSON_HEADERS = { 'Content-Type': 'application/json; charset=utf-8' };
 
 function json(data, status = 200) {
   return new Response(JSON.stringify(data), { status, headers: JSON_HEADERS });
-}
-
-function isUploadConfigured(env) {
-  return Boolean(env.GOOGLE_SERVICE_ACCOUNT_JSON && env.DRIVE_FOLDER_ID);
 }
 
 function sanitizeFileName(name) {
@@ -31,13 +27,14 @@ export async function onRequestOptions() {
 
 export async function onRequestGet(context) {
   return json({
-    configured: isUploadConfigured(context.env),
+    configured: isDriveAuthConfigured(context.env),
+    authMode: getDriveAuthMode(context.env),
     maxFileBytes: MAX_FILE_BYTES,
   });
 }
 
 export async function onRequestPost(context) {
-  if (!isUploadConfigured(context.env)) {
+  if (!isDriveAuthConfigured(context.env)) {
     return json(
       { ok: false, error: 'Yükleme henüz yapılandırılmamış. Cloudflare ortam değişkenlerine bakın.' },
       503,
@@ -75,7 +72,7 @@ export async function onRequestPost(context) {
   const fileBytes = await file.arrayBuffer();
 
   try {
-    const accessToken = await getGoogleAccessToken(context.env.GOOGLE_SERVICE_ACCOUNT_JSON);
+    const accessToken = await getDriveAccessToken(context.env);
     const created = await uploadToDriveFolder({
       accessToken,
       folderId: context.env.DRIVE_FOLDER_ID,

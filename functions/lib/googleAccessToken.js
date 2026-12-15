@@ -59,3 +59,56 @@ export async function getGoogleAccessToken(serviceAccountJson) {
   const tokenData = await tokenResponse.json();
   return tokenData.access_token;
 }
+
+export async function getGoogleAccessTokenFromRefreshToken(clientId, clientSecret, refreshToken) {
+  const tokenResponse = await fetch('https://oauth2.googleapis.com/token', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams({
+      client_id: clientId,
+      client_secret: clientSecret,
+      refresh_token: refreshToken,
+      grant_type: 'refresh_token',
+    }),
+  });
+
+  if (!tokenResponse.ok) {
+    const detail = await tokenResponse.text();
+    throw new Error(`Google OAuth token hatası: ${detail}`);
+  }
+
+  const tokenData = await tokenResponse.json();
+  if (!tokenData.access_token) {
+    throw new Error('Google OAuth access_token alınamadı.');
+  }
+  return tokenData.access_token;
+}
+
+/** Kişisel Gmail için OAuth tercih edilir; servis hesabının depolama kotası yoktur. */
+export async function getDriveAccessToken(env) {
+  const hasOAuth = env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET && env.GOOGLE_REFRESH_TOKEN;
+  if (hasOAuth) {
+    return getGoogleAccessTokenFromRefreshToken(
+      env.GOOGLE_CLIENT_ID,
+      env.GOOGLE_CLIENT_SECRET,
+      env.GOOGLE_REFRESH_TOKEN,
+    );
+  }
+  if (env.GOOGLE_SERVICE_ACCOUNT_JSON) {
+    return getGoogleAccessToken(env.GOOGLE_SERVICE_ACCOUNT_JSON);
+  }
+  throw new Error('Google kimlik bilgisi yapılandırılmamış.');
+}
+
+export function isDriveAuthConfigured(env) {
+  if (!env.DRIVE_FOLDER_ID) return false;
+  const hasOAuth = Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET && env.GOOGLE_REFRESH_TOKEN);
+  if (hasOAuth) return true;
+  return Boolean(env.GOOGLE_SERVICE_ACCOUNT_JSON);
+}
+
+export function getDriveAuthMode(env) {
+  if (!isDriveAuthConfigured(env)) return 'none';
+  if (env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET && env.GOOGLE_REFRESH_TOKEN) return 'oauth';
+  return 'service_account';
+}
