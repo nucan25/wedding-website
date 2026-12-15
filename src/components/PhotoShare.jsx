@@ -13,7 +13,8 @@ function PhotoShare() {
             <p className="text-xs font-medium uppercase tracking-[0.28em] text-[#685d58]">Fotoğraf paylaşımı</p>
             <h2 className="mt-4 font-display text-4xl text-[#2d2420] sm:text-5xl">Düğün anlarını birlikte saklayalım</h2>
             <p className="mt-4 max-w-xl text-base leading-7 text-[#4d4540]">
-              Google Drive klasörünü açıp fotoğraflarınızı doğrudan yükleyebilirsiniz. Böylece düğün sonrası tüm anılar tek yerde toplanır.
+              Linki açtıktan sonra Google hesabınızla oturum açın; ardından klasöre fotoğraflarınızı ekleyin. Yükleme seçeneği görünmüyorsa klasör
+              “görüntüleyici” yetkisiyle paylaşılmış olabilir — düğün sahiplerinden “düzenleyici” link isteyin.
             </p>
 
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
@@ -37,19 +38,29 @@ function PhotoShare() {
               </a>
             </div>
 
-            <div className="mt-8 grid gap-4 sm:grid-cols-2">
+            <div className="mt-8 grid gap-4 lg:grid-cols-3">
               <div className="rounded-[1.5rem] border border-[#ebdcca] bg-[#fffaf5] p-4">
-                <p className="mb-2 text-xs font-medium uppercase tracking-[0.2em] text-[#635b58]">iPhone</p>
+                <p className="mb-2 text-xs font-medium uppercase tracking-[0.2em] text-[#635b58]">Bilgisayar</p>
                 <ol className="space-y-2 text-sm leading-6 text-[#463f3d]">
-                  <li>1. Google Drive uygulamasını açın.</li>
-                  <li>2. “Fotoğraf Yükle” seçeneğine dokunun.</li>
+                  <li>1. Sağ üstten <strong>Oturum açın</strong> deyin (Google hesabı gerekir).</li>
+                  <li>2. Sol üstte <strong>+ Yeni</strong> → <strong>Dosya yükle</strong>.</li>
+                  <li>3. İsterseniz fotoğrafları klasör penceresine sürükleyip bırakın.</li>
                 </ol>
               </div>
               <div className="rounded-[1.5rem] border border-[#ebdcca] bg-[#fffaf5] p-4">
-                <p className="mb-2 text-xs font-medium uppercase tracking-[0.2em] text-[#635b58]">Android</p>
+                <p className="mb-2 text-xs font-medium uppercase tracking-[0.2em] text-[#635b58]">iPhone / Android</p>
                 <ol className="space-y-2 text-sm leading-6 text-[#463f3d]">
-                  <li>1. Drive klasörüne girin.</li>
-                  <li>2. Üstteki ekle simgesine basın.</li>
+                  <li>1. Linki <strong>Google Drive</strong> uygulamasında açın (tarayıcıda da oturum açabilirsiniz).</li>
+                  <li>2. <strong>Düğün</strong> klasöründe alttaki <strong>+</strong> (veya yükle) simgesine dokunun.</li>
+                  <li>3. Galeriden seçin veya yeni çektiğiniz fotoğrafı ekleyin.</li>
+                </ol>
+              </div>
+              <div className="rounded-[1.5rem] border border-[#e8d4c8] bg-[#fff8f3] p-4">
+                <p className="mb-2 text-xs font-medium uppercase tracking-[0.2em] text-[#8a5a4a]">Sizin (klasör sahibi)</p>
+                <ol className="space-y-2 text-sm leading-6 text-[#463f3d]">
+                  <li>1. Drive’da klasöre sağ tık → <strong>Paylaş</strong>.</li>
+                  <li>2. <strong>Genel erişim</strong>: Bağlantıya sahip olan herkes → <strong>Düzenleyici</strong>.</li>
+                  <li>3. Bu linki sitede bırakın; misafirler yalnızca görüntüleyici ise yükleme butonu çıkmaz.</li>
                 </ol>
               </div>
             </div>
