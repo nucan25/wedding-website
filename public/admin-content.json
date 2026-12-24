@@ -5,7 +5,6 @@
   ],
   "eventName": "Düğün Davetiyesi",
   "date": "2027-01-30T18:00:00+03:00",
-  "driveFolderUrl": "https://drive.google.com/drive/folders/17LQjoeVtZhgtTUG-sh0-sXznDqeFZrBB?usp=sharing",
   "heroImage": "/uploads/gemini-generated-image-3hv1313hv1313hv1.jpeg",
   "musicByEvent": {
     "event-wedding": {
@@ -68,7 +67,7 @@
     ],
     "event-kina": [
       {
-        "time": "19:30",
+        "time": "18:00",
         "title": "Karşılama",
         "description": "TODO: Kına gecesi için aile dost karşılama ve hoş geldin."
       },
@@ -118,7 +117,7 @@
     "event-kina": {
       "id": "event-kina",
       "title": "Kına Gecesi",
-      "date": "2027-01-28T19:30:00+03:00",
+      "date": "2027-01-28T18:00:00+03:00",
       "venueName": "Canlar Düğün Salonu",
       "venueAddress": "Osmangazi, 13. Ara Sk., 25070 Palandöken/Erzurum",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Canlar+D%C3%BC%C4%9F%C3%BCn+Salonu+Osmangazi+13.+Ara+Sk.+25070+Paland%C3%B6ken%2FErzurum",

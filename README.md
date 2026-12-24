@@ -8,7 +8,6 @@ Bu proje, tek sayfalık, mobil öncelikli ve statik bir düğün davetiyesi web 
 - Düğün, kına gecesi ve gelin çıkarma için ayrı etkinlik kartları
 - Özel sayaç (countdown) ve etkinlik bazlı saat gösterimi
 - Google Maps ve takvim ekleme bağlantıları
-- Google Drive fotoğraf paylaşımı için QR ve yönlendirme alanı
 - Event bazlı arka plan müziği desteği
 - SEO ve sosyal medya paylaşım meta etiketleri
 
@@ -70,7 +69,6 @@ Aşağıdaki alanları buradan düzenleyebilirsiniz:
 - Düğün tarihi ve saati
 - Mekan adı ve adresi
 - Google Maps bağlantısı
-- Google Drive paylaşımlı klasör linki
 - Etkinlik bazlı açıklamalar
 - Hikâye / zaman çizgisi metinleri
 - Program akışı
@@ -87,7 +85,6 @@ export const weddingConfig = {
   venueName: 'Mekân Adı',
   venueAddress: 'Mekân Adresi',
   directionsUrl: 'https://maps.google.com/....',
-  driveFolderUrl: 'https://drive.google.com/drive/folders/....',
 };
 ```
 
@@ -97,7 +94,6 @@ Aşağıdaki klasörleri kullanabilirsiniz:
 
 - Ana görseller: `src/assets/images/`
 - Hikâye görselleri: `src/assets/images/`
-- QR kod görseli: `public/qr/drive.png`
 - MP3 müzik dosyaları: `public/audio/`
 - Sosyal paylaşım görseli: `public/og-kapak.jpg`
 - Takvim dosyası: `public/takvim.ics`
@@ -109,19 +105,6 @@ Aşağıdaki klasörleri kullanabilirsiniz:
 - `public/audio/gelin-cikarma.mp3`
 
 Müzik dosyasını değiştirmek için `src/config.js` içindeki `musicByEvent` alanını güncellemeniz yeterlidir.
-
-## QR ve fotoğraf paylaşımı
-
-Misafirler siteden fotoğraf yükleyebilir (Google hesabı gerekmez). Cloudflare **Pages Function** (`/api/upload`) dosyaları sizin **Google Drive** klasörüne yazar.
-
-Kurulum adımları: [docs/FOTO-YUKLEME.md](docs/FOTO-YUKLEME.md)
-
-Özet:
-
-1. Google Cloud’da servis hesabı + Drive API.
-2. Drive klasörünü servis hesabı e-postasıyla **Düzenleyici** paylaşın.
-3. Cloudflare Pages ortam değişkenleri: `DRIVE_FOLDER_ID`, `GOOGLE_SERVICE_ACCOUNT_JSON`.
-4. Albüm linki için `driveFolderUrl` ve `public/qr/drive.png` (isteğe bağlı).
 
 ## SEO ve paylaşım
 

@@ -19,7 +19,6 @@ const getDefaultDraft = () => {
     couple: [...config.couple],
     eventName: config.eventName,
     date: config.date,
-    driveFolderUrl: config.driveFolderUrl,
     heroImage: config.heroImage,
     musicByEvent: { ...config.musicByEvent },
     program: JSON.parse(JSON.stringify(config.program ?? [])),
@@ -60,7 +59,6 @@ function readSavedDraft() {
       couple: saved.couple || base.couple,
       eventName: saved.eventName || base.eventName,
       date: saved.date || base.date,
-      driveFolderUrl: saved.driveFolderUrl || base.driveFolderUrl,
       heroImage: saved.heroImage || base.heroImage,
       musicByEvent: { ...base.musicByEvent, ...(saved.musicByEvent ?? {}) },
       program: saved.program || base.program,
@@ -352,7 +350,6 @@ function AdminPage() {
       couple: draft.couple,
       eventName: draft.eventName,
       date: draft.date,
-      driveFolderUrl: draft.driveFolderUrl,
       heroImage: draft.heroImage,
       musicByEvent: draft.musicByEvent,
       program: draft.program,
@@ -679,16 +676,6 @@ function AdminPage() {
                   </div>
                 </div>
               ))}
-            </div>
-          </section>
-
-          <section className="rounded-[1.5rem] border border-[#ebdcca] bg-[#fffaf5] p-4 sm:p-5">
-            <h2 className="font-display text-3xl text-[#2d2420]">Fotoğraf paylaşımı</h2>
-            <div className="mt-5 rounded-[1.2rem] border border-[#d7cec4] bg-white p-4">
-              <label className="block text-sm font-medium text-[#463f3d]">
-                <span className="mb-2 block">Google Drive klasör linki</span>
-                <input value={draft.driveFolderUrl ?? ''} onChange={(event) => setDraft((current) => ({ ...current, driveFolderUrl: event.target.value }))} className="w-full rounded-full border border-[#d8c6b1] bg-white px-4 py-2.5 outline-none focus:border-[#7a9280]" />
-              </label>
             </div>
           </section>
 

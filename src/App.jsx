@@ -4,7 +4,6 @@ import Countdown from './components/Countdown.jsx';
 import Story from './components/Story.jsx';
 import Program from './components/Program.jsx';
 import Venue from './components/Venue.jsx';
-import PhotoShare from './components/PhotoShare.jsx';
 import Faq from './components/Faq.jsx';
 import Footer from './components/Footer.jsx';
 import { getWeddingConfig } from './config.js';
@@ -81,7 +80,6 @@ function App() {
       <Story activeEventId={activeEvent.id} />
       <Program activeEvent={activeEvent} />
       <Venue activeEvent={activeEvent} />
-      <PhotoShare />
       <Faq activeEventId={activeEvent.id} />
       <Footer />
     </div>

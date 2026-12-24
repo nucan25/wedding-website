@@ -99,7 +99,6 @@ const defaultConfig = {
     'https://www.google.com/maps/dir/Armada+D%C3%BC%C4%9F%C3%BCn+Ve+Kongre+Salonu,+Harput+Mahallesi,+5.+Sk.+No:17,+25070+Paland%C3%B6ken%2FErzurum/Armada+D%C3%BC%C4%9F%C3%BCn+Ve+Kongre+Salonu,+Harput+Mahallesi,+5.+Sk.+No:17,+25070+Paland%C3%B6ken%2FErzurum/@39.9373297,41.3578315,11.7z/data=!4m13!4m12!1m5!1m1!1s0x406e5ef3a39d4aff:0x32d2fe29f04edc56!2m2!1d41.2448973!2d39.8877113!1m5!1m1!1s0x406e5ef3a39d4aff:0x32d2fe29f04edc56!2m2!1d41.2448973!2d39.8877113?entry=ttu&g_ep=EgoyMDI2MTEwOS4wIKXMDSoASAFQAw%3D%3D',
   googleMapsEmbedUrl:
     'https://www.google.com/maps?q=Armada%20D%C3%BC%C4%9F%C3%BCn%20Ve%20Kongre%20Salonu%2C%20Harput%20Mahallesi%2C%205.%20Sk.%20No%3A17%2C%2025070%20Paland%C3%B6ken%2FErzurum&output=embed',
-  driveFolderUrl: 'https://drive.google.com/drive/folders/17LQjoeVtZhgtTUG-sh0-sXznDqeFZrBB?usp=sharing',
   siteUrl: 'https://simeyye-nurullah-wedding.nucan1996.workers.dev',
   musicTitle: 'Aşkın Mevsimi Olmaz Ki',
   musicUrl: '/audio/dugun.mp3',
@@ -137,7 +136,7 @@ const defaultConfig = {
     'event-kina': buildEvent({
       id: 'event-kina',
       title: 'Kına Gecesi',
-      date: '2027-01-28T19:30:00+03:00',
+      date: '2027-01-28T18:00:00+03:00',
       venueName: 'Canlar Düğün Salonu',
       venueAddress: 'Osmangazi, 13. Ara Sk., 25070 Palandöken/Erzurum',
       directionsUrl:
@@ -165,7 +164,7 @@ const defaultConfig = {
   },
   kınaEvent: {
     title: 'Kına Gecesi',
-    date: '2027-01-28T19:30:00+03:00',
+    date: '2027-01-28T18:00:00+03:00',
     venueName: 'Canlar Düğün Salonu',
     venueAddress: 'Osmangazi, 13. Ara Sk., 25070 Palandöken/Erzurum',
     directionsUrl:
@@ -282,7 +281,7 @@ const defaultConfig = {
       { time: '21:00', title: 'Dans', description: 'TODO: Eğlence, dans ve sonradan başlayan coşku.' },
     ],
     'event-kina': [
-      { time: '19:30', title: 'Karşılama', description: 'TODO: Kına gecesi için aile dost karşılama ve hoş geldin.' },
+      { time: '18:00', title: 'Karşılama', description: 'TODO: Kına gecesi için aile dost karşılama ve hoş geldin.' },
       { time: '20:00', title: 'Kına Töreni', description: 'TODO: Kına töreni ve kısa sözler.' },
       { time: '21:00', title: 'Aile Sohbeti', description: 'TODO: Aileler arası sıcak ve samimi sohbet.' },
     ],
