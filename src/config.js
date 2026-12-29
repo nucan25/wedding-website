@@ -128,7 +128,8 @@ const defaultConfig = {
         'https://www.google.com/maps/dir/Armada+D%C3%BC%C4%9F%C3%BCn+Ve+Kongre+Salonu,+Harput+Mahallesi,+5.+Sk.+No:17,+25070+Paland%C3%B6ken%2FErzurum/Armada+D%C3%BC%C4%9F%C3%BCn+Ve+Kongre+Salonu,+Harput+Mahallesi,+5.+Sk.+No:17,+25070+Paland%C3%B6ken%2FErzurum/@39.9373297,41.3578315,11.7z/data=!4m13!4m12!1m5!1m1!1s0x406e5ef3a39d4aff:0x32d2fe29f04edc56!2m2!1d41.2448973!2d39.8877113!1m5!1m1!1s0x406e5ef3a39d4aff:0x32d2fe29f04edc56!2m2!1d41.2448973!2d39.8877113?entry=ttu&g_ep=EgoyMDI2MTEwOS4wIKXMDSoASAFQAw%3D%3D',
       googleMapsEmbedUrl:
         'https://www.google.com/maps?q=Armada%20D%C3%BC%C4%9F%C3%BCn%20Ve%20Kongre%20Salonu%2C%20Harput%20Mahallesi%2C%205.%20Sk.%20No%3A17%2C%2025070%20Paland%C3%B6ken%2FErzurum&output=embed',
-      description: 'TODO: Düğün gününün akışı, kucaklaşma anları ve özel anlara dair kısa açıklama.',
+      description:
+        'Yıllarca hayalini kurduğumuz gün geldi; sevdiklerimizle kucaklaşmalar, gözyaşları ve kahkahalarla dolu bir akşam geçireceğiz. Sizinle aynı salonda olmak bizim için en büyük mutluluk.',
       heroImage,
       coverAlt: 'Düğün kapak görseli',
       buttonLabel: 'Düğün',
@@ -143,7 +144,8 @@ const defaultConfig = {
         'https://www.google.com/maps/search/?api=1&query=Canlar+D%C3%BC%C4%9F%C3%BCn+Salonu+Osmangazi+13.+Ara+Sk.+25070+Paland%C3%B6ken%2FErzurum',
       googleMapsEmbedUrl:
         'https://www.google.com/maps?q=Osmangazi%2C%2013.%20Ara%20Sk.%2C%2025070%20Paland%C3%B6ken%2FErzurum&output=embed',
-      description: 'Kına gecesi için özel karşılama, aile sıcaklığı ve kısa programa ait açıklama.',
+      description:
+        'Geleneklerimizi sevgiyle yaşayacağımız, aile sıcaklığının ve müziğin bir arada olduğu özel bir gece. Bu mutluluğu sizlerle paylaşmak istiyoruz.',
       heroImage: story2,
       coverAlt: 'Kına gecesi kapak görseli',
       buttonLabel: 'Kına',
@@ -151,12 +153,13 @@ const defaultConfig = {
     'event-gelin-cikarma': buildEvent({
       id: 'event-gelin-cikarma',
       title: 'Gelin Çıkarma',
-      date: '2027-01-30T10:00:00+03:00',
+      date: '2027-01-30T09:00:00+03:00',
       venueName: 'Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok, Kayakyolu, Erzurum',
       venueAddress: 'Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok, Kayakyolu, Erzurum',
       directionsUrl: 'https://www.google.com/maps?q=39.881035,41.275146',
       googleMapsEmbedUrl: 'https://www.google.com/maps?q=39.881035,41.275146&output=embed',
-      description: 'Sabah gelin çıkarma için hazırlık, yolculuk ve aile coşkusunu anlatan özel metin.',
+      description:
+        'Sabahın erken saatlerinde başlayan konvoyumuz, gelin çıkarma coşkusu ve baba ocağından alınan dualarla dolu unutulmaz bir yolculuk.',
       heroImage: story3,
       coverAlt: 'Gelin çıkarma kapak görseli',
       buttonLabel: 'Gelin Çıkarma',
@@ -173,7 +176,7 @@ const defaultConfig = {
   },
   gelinCikarmaEvent: {
     title: 'Sabah Gelin Çıkarma',
-    date: '2027-01-30T10:00:00+03:00',
+    date: '2027-01-30T09:00:00+03:00',
     venueName: 'Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok, Kayakyolu, Erzurum',
     venueAddress: 'Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok, Kayakyolu, Erzurum',
     directionsUrl: 'https://www.google.com/maps?q=39.881035,41.275146',
@@ -181,7 +184,7 @@ const defaultConfig = {
   },
   palette: 'romantik, sıcak krem + adaçayı yeşili, serif başlık',
   storyIntro:
-    'TODO: Hikâyemiz kısa bir metin. Bu alanı özel anılarınızla doldurun.',
+    'Küçük tesadüflerle başlayan yolculuğumuz, her adımda büyüyen bir sevgiye dönüştü. Şimdi en güzel ‘merhaba’yı sizlere söyleme vaktimiz.',
   story: [
     {
       year: '2021',
@@ -275,53 +278,139 @@ const defaultConfig = {
   },
   programByEvent: {
     'event-wedding': [
-      { time: '18:00', title: 'Karşılama', description: 'TODO: Misafirlerimize sıcak bir karşılama ve kokteyl.' },
-      { time: '19:00', title: 'Tören', description: 'TODO: Nikâh ve söz töreni detayları.' },
-      { time: '20:00', title: 'Yemek', description: 'TODO: Akşam yemeği ve kutlamanın başlangıcı.' },
-      { time: '21:00', title: 'Dans', description: 'TODO: Eğlence, dans ve sonradan başlayan coşku.' },
+      {
+        time: '18:00',
+        title: 'Karşılama',
+        description: 'Sevdiklerimizi sıcak bir karşılama ile ağırlıyoruz; heyecanımızı birlikte paylaşıyoruz.',
+      },
+      {
+        time: '19:00',
+        title: 'Tören',
+        description: 'Nikâh törenimiz; kalpten gelen ‘evet’lerle yeni hayatımıza ‘merhaba’ dediğimiz an.',
+      },
+      {
+        time: '19:15',
+        title: 'Yemek',
+        description: 'Akşam yemeğimiz ve kutlamamızın başlangıcı; sofrada bir araya geliyoruz.',
+      },
+      {
+        time: '19:45',
+        title: 'Dans',
+        description: 'Müziğin ve dansın kalbimize dokunduğu, gecenin sonuna dek süren coşkulu eğlence.',
+      },
     ],
     'event-kina': [
-      { time: '18:00', title: 'Karşılama', description: 'TODO: Kına gecesi için aile dost karşılama ve hoş geldin.' },
-      { time: '20:00', title: 'Kına Töreni', description: 'TODO: Kına töreni ve kısa sözler.' },
-      { time: '21:00', title: 'Aile Sohbeti', description: 'TODO: Aileler arası sıcak ve samimi sohbet.' },
+      {
+        time: '18:00',
+        title: 'Karşılama',
+        description:
+          'Ailemiz ve yakın dostlarımızla buluştuğumuz, sıcak bir hoş geldiniz ve ilk kahkahaların yankılandığı an.',
+      },
+      {
+        time: '20:00',
+        title: 'Kına Töreni',
+        description: 'Ellerimize kına yakıldığı, dualar edildiği ve geleneğimizi sevgiyle yaşadığımız tören.',
+      },
+      {
+        time: '20:30',
+        title: 'Dans',
+        description: 'Ritmin hiç düşmediği, sevdiğimiz şarkılarla gecenin sonuna dek süren eğlence ve dans.',
+      },
     ],
     'event-gelin-cikarma': [
-      { time: '10:00', title: 'Hazırlık', description: 'TODO: Sabah hazırlık ve aile koşturması.' },
-      { time: '11:00', title: 'Yolculuk', description: 'TODO: Gelin çıkarmaya doğru hareket etme ve gurur anı.' },
-      { time: '12:00', title: 'Ayrılık Anı', description: 'TODO: Aile ve yakınların son kez bir araya geldiği özel an.' },
+      {
+        time: '09:00',
+        title: 'Hazırlık',
+        description: 'Sabahın ilk ışıklarıyla başlayan hazırlıklar, aile koşturmacası ve heyecan dolu bekleyiş.',
+      },
+      {
+        time: '09:30',
+        title: 'Yolculuk',
+        description: 'Davul zurna ve kornalar eşliğinde gelin çıkarmaya doğru hareket ettiğimiz coşkulu konvoy.',
+      },
+      {
+        time: '11:00',
+        title: 'Damat Evine Dönüş',
+        description: 'Konvoyumuzla damat evine dönüş; mutluluğumuz ve tebessümümüzle yeni günümüze devam.',
+      },
     ],
   },
   faqsByEvent: {
     'event-wedding': [
-      { question: 'Kıyafet kodu nedir?', answer: 'TODO: Kıyafet kodu açıklaması; örn. “Resmî / şık ve rahat.”' },
-      { question: 'Çocuklar katılabilir mi?', answer: 'TODO: Çocuk kabulü bilgisi ve uygunluk notu.' },
-      { question: 'Otopark var mı?', answer: 'TODO: Otopark, ulaşım ve park etme boşluğu bilgisi.' },
-      { question: 'Hava durumu için ne bilmeliyim?', answer: 'TODO: Hava koşullarına göre öneriler; örn. akşamda hafif bir hırka.' },
-      { question: 'Konaklama önerisi var mı?', answer: 'TODO: Yakın otel veya konaklama önerileri.' },
+      {
+        question: 'Kıyafet kodu nedir?',
+        answer: 'Şık ve resmî davet kıyafeti rica ediyoruz. Takım elbise veya abiye/elbise uygun olur.',
+      },
+      {
+        question: 'Otopark var mı?',
+        answer: 'Armada Düğün ve Kongre Salonu çevresinde misafir otoparkı mevcuttur.',
+      },
+      {
+        question: 'Hava durumu için ne bilmeliyim?',
+        answer: 'Akşam serin olabilir; ince bir mont veya şal yanınızda olsun. Karşılama 18.00’de başlıyor.',
+      },
     ],
     'event-kina': [
-      { question: 'Kına gecesine kimler katılabilir?', answer: 'TODO: Kına gecesinde aile ve yakın misafirler için özel davet bilgisi.' },
-      { question: 'Kıyafet kodu nedir?', answer: 'TODO: Kına gecesi için uygun şık ve rahat kıyafetler.' },
-      { question: 'Akşam ne zaman başlıyor?', answer: 'TODO: Kına gecesi başlangıç saatini belirtin.' },
+      {
+        question: 'Akşam ne zaman başlıyor?',
+        answer: 'Kına gecesi karşılamamız 18.00’de başlıyor. Kına töreni 20.00, eğlence 20.30 civarında.',
+      },
     ],
     'event-gelin-cikarma': [
-      { question: 'Sabah saat kaçta başlıyor?', answer: 'TODO: Gelin çıkarma için sabah saat bilgisi.' },
-      { question: 'Yolculuk için hazırlık gerekli mi?', answer: 'TODO: Duyuru ve hazırlık bilgisi.' },
-      { question: 'Aileler nereye gelecek?', answer: 'TODO: Toplanma noktası veya etkinlik adresi bilgisi.' },
+      {
+        question: 'Sabah saat kaçta başlıyor?',
+        answer: 'Gelin çıkarma hazırlıkları 09.00’de başlıyor. Konvoy 09.30’da hareket ediyor.',
+      },
+      {
+        question: 'Yolculuk için hazırlık gerekli mi?',
+        answer: 'Sıcak ve rahat kıyafet, uygun ayakkabı ve şarjı dolu telefon yeterli.',
+      },
     ],
   },
   program: [
-    { time: '18:00', title: 'Karşılama', description: 'TODO: Misafirlerimize sıcak bir karşılama ve kokteyl.' },
-    { time: '19:00', title: 'Tören', description: 'TODO: Nikâh ve söz töreni detayları.' },
-    { time: '20:00', title: 'Yemek', description: 'TODO: Akşam yemeği ve kutlamanın başlangıcı.' },
-    { time: '21:00', title: 'Dans', description: 'TODO: Eğlence, dans ve sonradan başlayan coşku.' },
+    {
+      time: '18:00',
+      title: 'Karşılama',
+      description: 'Sevdiklerimizi sıcak bir karşılama ile ağırlıyoruz; heyecanımızı birlikte paylaşıyoruz.',
+    },
+    {
+      time: '19:00',
+      title: 'Tören',
+      description: 'Nikâh törenimiz; kalpten gelen ‘evet’lerle yeni hayatımıza ‘merhaba’ dediğimiz an.',
+    },
+    {
+      time: '19:15',
+      title: 'Yemek',
+      description: 'Akşam yemeğimiz ve kutlamamızın başlangıcı; sofrada bir araya geliyoruz.',
+    },
+    {
+      time: '19:45',
+      title: 'Dans',
+      description: 'Müziğin ve dansın kalbimize dokunduğu, gecenin sonuna dek süren coşkulu eğlence.',
+    },
   ],
   faqs: [
-    { question: 'Kıyafet kodu nedir?', answer: 'TODO: Kıyafet kodu açıklaması; örn. “Resmî / şık ve rahat.”' },
-    { question: 'Çocuklar katılabilir mi?', answer: 'TODO: Çocuk kabulü bilgisi ve uygunluk notu.' },
-    { question: 'Otopark var mı?', answer: 'TODO: Otopark, ulaşım ve park etme boşluğu bilgisi.' },
-    { question: 'Hava durumu için ne bilmeliyim?', answer: 'TODO: Hava koşullarına göre öneriler; örn. akşamda hafif bir hırka.' },
-    { question: 'Konaklama önerisi var mı?', answer: 'TODO: Yakın otel veya konaklama önerileri.' },
+    {
+      question: 'Kıyafet kodu nedir?',
+      answer:
+        'Şık ve resmî davet kıyafeti rica ediyoruz. Kadınlar için elbise veya abiye, erkekler için takım elbise uygun olur.',
+    },
+    {
+      question: 'Çocuklar katılabilir mi?',
+      answer: 'Evet, çocuklarımızı da aramızda görmekten mutluluk duyarız.',
+    },
+    {
+      question: 'Otopark var mı?',
+      answer: 'Etkinlik mekânlarında misafir otoparkı bulunmaktadır.',
+    },
+    {
+      question: 'Hava durumu için ne bilmeliyim?',
+      answer: 'Ocak ayında Erzurum’da hava soğuk olabilir; mont veya şal getirmenizi öneririz.',
+    },
+    {
+      question: 'Konaklama önerisi var mı?',
+      answer: 'Şehir dışından gelen misafirlerimiz için bize ulaşabilirsiniz; yardımcı olmaktan memnuniyet duyarız.',
+    },
   ],
   imageGallery: [story1, story2, story3],
   heroImage,
