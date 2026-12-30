@@ -19,8 +19,9 @@ DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Istanbul:20270128T180000
 DTEND;TZID=Europe/Istanbul:20270128T220000
 SUMMARY:Kına Gecesi
-LOCATION:Canlar Düğün Salonu\, Osmangazi\, 13. Ara Sk.\, 25070 Palandöken/Erzurum
-DESCRIPTION:Kına gecesi\nMekan: Canlar Düğün Salonu\nAdres: Osmangazi\, 13. Ara Sk.\, 25070 Palandöken/Erzurum\nKarşılama: 18:00
+LOCATION:Canlar Düğün Salonu\, Osmangazi\, 13. Ara Sk.\, 25070 Palandöken\, Erzurum
+URL:https://www.google.com/maps/search/?api=1&query=Canlar+D%C3%BC%C4%9F%C3%BCn+Salonu+Osmangazi+13.+Ara+Sk.+25070+Paland%C3%B6ken%2FErzurum
+DESCRIPTION:Kına Gecesi\nMekan: Canlar Düğün Salonu\nAdres: Osmangazi\, 13. Ara Sk.\, 25070 Palandöken\, Erzurum\nKarşılama: 18:00\nHarita: https://www.google.com/maps/search/?api=1&query=Canlar+D%C3%BC%C4%9F%C3%BCn+Salonu+Osmangazi+13.+Ara+Sk.+25070+Paland%C3%B6ken%2FErzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:dugun-2027@dugun-sitesi
@@ -28,8 +29,10 @@ DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Istanbul:20270130T180000
 DTEND;TZID=Europe/Istanbul:20270130T230000
 SUMMARY:Sümeyye & Nurullah Düğün Davetiyesi
-LOCATION:Armada Düğün ve Kongre Salonu\, Harput Mahallesi\, 5. Sk. No:17\, 25070 Palandöken/Erzurum
-DESCRIPTION:Düğün davetiyesi\nMekan: Armada Düğün ve Kongre Salonu\nAdres: Harput Mahallesi\, 5. Sk. No:17\, 25070 Palandöken/Erzurum\nKarşılama: 18:00
+LOCATION:Armada Düğün ve Kongre Salonu\, Harput Mahallesi\, 5. Sk. No:17\, 25070 Palandöken\, Erzurum
+GEO:39.8877113;41.2448973
+URL:https://www.google.com/maps?q=Armada%20D%C3%BC%C4%9F%C3%BCn%20Ve%20Kongre%20Salonu%2C%20Harput%20Mahallesi%2C%205.%20Sk.%20No%3A17%2C%2025070%20Paland%C3%B6ken%2FErzurum
+DESCRIPTION:Düğün\nMekan: Armada Düğün ve Kongre Salonu\nAdres: Harput Mahallesi\, 5. Sk. No:17\, 25070 Palandöken\, Erzurum\nKarşılama: 18:00\nHarita: https://www.google.com/maps/dir/Armada+D%C3%BC%C4%9F%C3%BCn+Ve+Kongre+Salonu\,+Harput+Mahallesi\,+5.+Sk.+No:17\,+25070+Paland%C3%B6ken%2FErzurum/Armada+D%C3%BC%C4%9F%C3%BCn+Ve+Kongre+Salonu\,+Harput+Mahallesi\,+5.+Sk.+No:17\,+25070+Paland%C3%B6ken%2FErzurum/@39.9373297\,41.3578315\,11.7z/data=!4m13!4m12!1m5!1m1!1s0x406e5ef3a39d4aff:0x32d2fe29f04edc56!2m2!1d41.2448973!2d39.8877113!1m5!1m1!1s0x406e5ef3a39d4aff:0x32d2fe29f04edc56!2m2!1d41.2448973!2d39.8877113?entry=ttu&g_ep=EgoyMDI2MTEwOS4wIKXMDSoASAFQAw%3D%3D
 END:VEVENT
 BEGIN:VEVENT
 UID:gelin-cikarma-2027@dugun-sitesi
@@ -37,7 +40,9 @@ DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Istanbul:20270130T090000
 DTEND;TZID=Europe/Istanbul:20270130T120000
 SUMMARY:Gelin Çıkarma
-LOCATION:Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok\, Kayakyolu\, Erzurum
-DESCRIPTION:Gelin çıkarma\nMekan: Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok\, Kayakyolu\, Erzurum\nHazırlık: 09:00\, konvoy: 09:30
+LOCATION:Doğuşehir Sitesi A Blok\, Yunus Emre Mah.\, Hürmet Sok.\, Kayakyolu\, Erzurum
+GEO:39.881035;41.275146
+URL:https://www.google.com/maps?q=39.881035,41.275146
+DESCRIPTION:Gelin Çıkarma\nMekan: Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok\, Kayakyolu\, Erzurum\nAdres: Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok\, Kayakyolu\, Erzurum\nHazırlık: 09:00\, konvoy: 09:30\nHarita: https://www.google.com/maps?q=39.881035\,41.275146
 END:VEVENT
 END:VCALENDAR
