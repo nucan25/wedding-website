@@ -151,7 +151,7 @@ const defaultConfig = {
     'event-gelin-cikarma': buildEvent({
       id: 'event-gelin-cikarma',
       title: 'Gelin Çıkarma',
-      date: '2027-01-30T10:00:00+03:00',
+      date: '2027-01-30T09:00:00+03:00',
       venueName: 'Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok, Kayakyolu, Erzurum',
       venueAddress: 'Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok, Kayakyolu, Erzurum',
       directionsUrl: 'https://www.google.com/maps?q=39.881035,41.275146',
@@ -173,7 +173,7 @@ const defaultConfig = {
   },
   gelinCikarmaEvent: {
     title: 'Sabah Gelin Çıkarma',
-    date: '2027-01-30T10:00:00+03:00',
+    date: '2027-01-30T09:00:00+03:00',
     venueName: 'Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok, Kayakyolu, Erzurum',
     venueAddress: 'Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok, Kayakyolu, Erzurum',
     directionsUrl: 'https://www.google.com/maps?q=39.881035,41.275146',
@@ -286,9 +286,9 @@ const defaultConfig = {
       { time: '21:00', title: 'Aile Sohbeti', description: 'TODO: Aileler arası sıcak ve samimi sohbet.' },
     ],
     'event-gelin-cikarma': [
-      { time: '10:00', title: 'Hazırlık', description: 'TODO: Sabah hazırlık ve aile koşturması.' },
-      { time: '11:00', title: 'Yolculuk', description: 'TODO: Gelin çıkarmaya doğru hareket etme ve gurur anı.' },
-      { time: '12:00', title: 'Ayrılık Anı', description: 'TODO: Aile ve yakınların son kez bir araya geldiği özel an.' },
+      { time: '09:00', title: 'Hazırlık', description: 'TODO: Sabah hazırlık ve aile koşturması.' },
+      { time: '09:30', title: 'Yolculuk', description: 'TODO: Gelin çıkarmaya doğru hareket etme ve gurur anı.' },
+      { time: '11:00', title: 'Damat Evine Dönüş', description: 'TODO: Damat evine dönüş ve kutlama.' },
     ],
   },
   faqsByEvent: {

@@ -34,10 +34,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gelin-cikarma-2027@dugun-sitesi
 DTSTAMP:20261230T000000Z
-DTSTART;TZID=Europe/Istanbul:20270130T100000
+DTSTART;TZID=Europe/Istanbul:20270130T090000
 DTEND;TZID=Europe/Istanbul:20270130T120000
 SUMMARY:Gelin Çıkarma
 LOCATION:Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok\, Kayakyolu\, Erzurum
-DESCRIPTION:Gelin çıkarma\nMekan: Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok\, Kayakyolu\, Erzurum\nHazırlık: 10:00\, konvoy: 11:00
+DESCRIPTION:Gelin çıkarma\nMekan: Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok\, Kayakyolu\, Erzurum\nHazırlık: 09:00\, konvoy: 09:30
 END:VEVENT
 END:VCALENDAR

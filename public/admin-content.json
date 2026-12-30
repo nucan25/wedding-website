@@ -84,19 +84,19 @@
     ],
     "event-gelin-cikarma": [
       {
-        "time": "10:00",
+        "time": "09:00",
         "title": "Hazırlık",
         "description": "Sabahın ilk ışıklarıyla başlayan hazırlıklar, aile koşturmacası ve heyecan dolu bekleyiş."
       },
       {
-        "time": "11:00",
+        "time": "09:30",
         "title": "Yolculuk",
         "description": "Davul zurna ve kornalar eşliğinde gelin çıkarmaya doğru hareket ettiğimiz coşkulu konvoy."
       },
       {
-        "time": "12:00",
-        "title": "Ayrılık Anı",
-        "description": "Aile ve yakınlarımızla vedalaştığımız, dualarla dolu özel an."
+        "time": "11:00",
+        "title": "Damat Evine Dönüş",
+        "description": "Konvoyumuzla damat evine dönüş; mutluluğumuz ve tebessümümüzle yeni günümüze devam."
       }
     ]
   },
@@ -130,7 +130,7 @@
     "event-gelin-cikarma": {
       "id": "event-gelin-cikarma",
       "title": "Gelin Çıkarma",
-      "date": "2027-01-30T10:00:00+03:00",
+      "date": "2027-01-30T09:00:00+03:00",
       "venueName": "Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok, Kayakyolu, Erzurum",
       "venueAddress": "Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok, Kayakyolu, Erzurum",
       "directionsUrl": "https://www.google.com/maps?q=39.881035,41.275146",
@@ -280,7 +280,7 @@
     "event-gelin-cikarma": [
       {
         "question": "Sabah saat kaçta başlıyor?",
-        "answer": "Gelin çıkarma hazırlıkları 10.00’de başlıyor; konvoy 11.00’de hareket ediyor."
+        "answer": "Gelin çıkarma hazırlıkları 09.00’de başlıyor; konvoy 09.30’da hareket ediyor."
       },
       {
         "question": "Yolculuk için hazırlık gerekli mi?",
