@@ -2,31 +2,42 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Düğün Sitesi//TR
 CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Istanbul
+X-LIC-LOCATION:Europe/Istanbul
+BEGIN:STANDARD
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:kina-2027@dugun-sitesi
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Istanbul:20270128T180000
 DTEND;TZID=Europe/Istanbul:20270128T220000
 SUMMARY:Kına Gecesi
 LOCATION:Canlar Düğün Salonu\, Osmangazi\, 13. Ara Sk.\, 25070 Palandöken/Erzurum
-DESCRIPTION:Kına gecesi\nMekan: Canlar Düğün Salonu\nAdres: Osmangazi\, 13. Ara Sk.\, 25070 Palandöken/Erzurum
+DESCRIPTION:Kına gecesi\nMekan: Canlar Düğün Salonu\nAdres: Osmangazi\, 13. Ara Sk.\, 25070 Palandöken/Erzurum\nKarşılama: 18:00
 END:VEVENT
 BEGIN:VEVENT
 UID:dugun-2027@dugun-sitesi
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Istanbul:20270130T180000
-DTEND;TZID=Europe/Istanbul:20270130T220000
+DTEND;TZID=Europe/Istanbul:20270130T230000
 SUMMARY:Sümeyye & Nurullah Düğün Davetiyesi
 LOCATION:Armada Düğün ve Kongre Salonu\, Harput Mahallesi\, 5. Sk. No:17\, 25070 Palandöken/Erzurum
-DESCRIPTION:Düğün davetiyesi\nMekan: Armada Düğün ve Kongre Salonu\nAdres: Harput Mahallesi\, 5. Sk. No:17\, 25070 Palandöken/Erzurum
+DESCRIPTION:Düğün davetiyesi\nMekan: Armada Düğün ve Kongre Salonu\nAdres: Harput Mahallesi\, 5. Sk. No:17\, 25070 Palandöken/Erzurum\nKarşılama: 18:00
 END:VEVENT
 BEGIN:VEVENT
 UID:gelin-cikarma-2027@dugun-sitesi
-DTSTAMP:20261229T000000Z
-DTSTART;TZID=Europe/Istanbul:20270130T090000
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Istanbul:20270130T100000
 DTEND;TZID=Europe/Istanbul:20270130T120000
 SUMMARY:Gelin Çıkarma
 LOCATION:Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok\, Kayakyolu\, Erzurum
-DESCRIPTION:Gelin çıkarma\nMekan: Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok\, Kayakyolu\, Erzurum\nAdres: Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok\, Kayakyolu\, Erzurum
+DESCRIPTION:Gelin çıkarma\nMekan: Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok\, Kayakyolu\, Erzurum\nHazırlık: 10:00\, konvoy: 11:00
 END:VEVENT
 END:VCALENDAR

@@ -32,12 +32,12 @@
       "description": "Nikâh törenimiz; kalpten gelen ‘evet’lerle yeni hayatımıza ‘merhaba’ dediğimiz an."
     },
     {
-      "time": "19:15",
+      "time": "20:00",
       "title": "Yemek",
       "description": "Akşam yemeğimiz ve kutlamamızın başlangıcı; sofrada bir araya geliyoruz."
     },
     {
-      "time": "19:45",
+      "time": "21:00",
       "title": "Dans",
       "description": "Müziğin ve dansın kalbimize dokunduğu, gecenin sonuna dek süren coşkulu eğlence."
     }
@@ -55,12 +55,12 @@
         "description": "Nikâh törenimiz; kalpten gelen ‘evet’lerle yeni hayatımıza ‘merhaba’ dediğimiz an."
       },
       {
-        "time": "19:15",
+        "time": "20:00",
         "title": "Yemek",
         "description": "Akşam yemeğimiz ve kutlamamızın başlangıcı; sofrada bir araya geliyoruz."
       },
       {
-        "time": "19:45",
+        "time": "21:00",
         "title": "Dans",
         "description": "Müziğin ve dansın kalbimize dokunduğu, gecenin sonuna dek süren coşkulu eğlence."
       }
@@ -77,26 +77,26 @@
         "description": "Ellerimize kına yakıldığı, dualar edildiği ve geleneğimizi sevgiyle yaşadığımız tören."
       },
       {
-        "time": "20:30",
-        "title": "Dans",
-        "description": "Ritmin hiç düşmediği, sevdiğimiz şarkılarla gecenin sonuna dek süren eğlence ve dans."
+        "time": "21:00",
+        "title": "Aile Sohbeti",
+        "description": "Aileler arası sıcak sohbet; müzik ve kahkahalarla süren gece."
       }
     ],
     "event-gelin-cikarma": [
       {
-        "time": "09:00",
+        "time": "10:00",
         "title": "Hazırlık",
         "description": "Sabahın ilk ışıklarıyla başlayan hazırlıklar, aile koşturmacası ve heyecan dolu bekleyiş."
       },
       {
-        "time": "09:30",
+        "time": "11:00",
         "title": "Yolculuk",
         "description": "Davul zurna ve kornalar eşliğinde gelin çıkarmaya doğru hareket ettiğimiz coşkulu konvoy."
       },
       {
-        "time": "11:00",
-        "title": "Damat Evine Dönüş",
-        "description": "Konvoyumuzla damat evine dönüş; mutluluğumuz ve tebessümümüzle yeni günümüze devam."
+        "time": "12:00",
+        "title": "Ayrılık Anı",
+        "description": "Aile ve yakınlarımızla vedalaştığımız, dualarla dolu özel an."
       }
     ]
   },
@@ -122,7 +122,7 @@
       "venueAddress": "Osmangazi, 13. Ara Sk., 25070 Palandöken/Erzurum",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Canlar+D%C3%BC%C4%9F%C3%BCn+Salonu+Osmangazi+13.+Ara+Sk.+25070+Paland%C3%B6ken%2FErzurum",
       "googleMapsEmbedUrl": "https://www.google.com/maps?q=Osmangazi%2C%2013.%20Ara%20Sk.%2C%2025070%20Paland%C3%B6ken%2FErzurum&output=embed",
-      "description": "Geleneklerimizi sevgiyle yaşayacağımız, aile sıcaklığının ve müziğin bir arada olduğu özel bir gece. Bu mutluluğu sizlerle paylaşmak istiyoruz.",
+      "description": "Kına gecesi için özel karşılama, aile sıcaklığı ve kısa programa ait açıklama.",
       "heroImage": "/uploads/k-na-gecesi-k-rm-z-ve-alt-n-is-lt-s.png",
       "coverAlt": "Kına gecesi kapak görseli",
       "buttonLabel": "Kına"
@@ -130,12 +130,12 @@
     "event-gelin-cikarma": {
       "id": "event-gelin-cikarma",
       "title": "Gelin Çıkarma",
-      "date": "2027-01-30T09:00:00+03:00",
+      "date": "2027-01-30T10:00:00+03:00",
       "venueName": "Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok, Kayakyolu, Erzurum",
       "venueAddress": "Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok, Kayakyolu, Erzurum",
       "directionsUrl": "https://www.google.com/maps?q=39.881035,41.275146",
       "googleMapsEmbedUrl": "https://www.google.com/maps?q=39.881035,41.275146&output=embed",
-      "description": "Sabahın erken saatlerinde başlayan konvoyumuz, gelin çıkarma coşkusu ve baba ocağından alınan dualarla dolu unutulmaz bir yolculuk.",
+      "description": "Sabah gelin çıkarma için hazırlık, yolculuk ve aile coşkusunu anlatan özel metin.",
       "heroImage": "/uploads/arac-n-arkas-na-kurdeleler-16-nov-2026-10-27-pm.png",
       "coverAlt": "Gelin çıkarma kapak görseli",
       "buttonLabel": "Gelin Çıkarma"
@@ -172,7 +172,7 @@
         {
           "year": "2027",
           "title": "Kına Öncesi",
-          "text": "Müzikler eşliğinde en sevdiklerimizle bir araya geliyor, gecenin enerjisini ilk andan itibaren yükseltiyoruz."
+          "text": "Müzikler eşliğinde en sevdiklerimizle bir araya geliyor, gecenin enerjisini ilk andan itibaren yükseltiyoruz",
           "image": "/uploads/gemini-generated-image-zgw009zgw009zgw0.jpeg"
         },
         {
@@ -221,54 +221,74 @@
   "faqs": [
     {
       "question": "Kıyafet kodu nedir?",
-      "answer": "Şık ve resmî davet kıyafeti rica ediyoruz. Kadınlar için elbise veya abiye, erkekler için takım elbise uygun olur. Rahat etmeniz için ayakkabı seçiminize dikkat edebilirsiniz."
+      "answer": "Şık ve resmî davet kıyafeti rica ediyoruz. Kadınlar için elbise veya abiye, erkekler için takım elbise uygun olur."
     },
     {
       "question": "Çocuklar katılabilir mi?",
-      "answer": "Evet, çocuklarımızı da aramızda görmekten mutluluk duyarız. Küçük misafirler için uzun süre oturma gerektiren bölümlerde yanınızda küçük bir etkinlik getirmeniz yeterli olabilir."
+      "answer": "Evet, çocuklarımızı da aramızda görmekten mutluluk duyarız."
     },
     {
       "question": "Otopark var mı?",
-      "answer": "Etkinlik mekânlarında misafir otoparkı bulunmaktadır. Yoğun saatlerde kısa bir yürüyüş gerekebilir; mümkünse birlikte gelmenizi öneririz."
+      "answer": "Etkinlik mekânlarında misafir otoparkı bulunmaktadır."
     },
     {
       "question": "Hava durumu için ne bilmeliyim?",
-      "answer": "Ocak ayında Erzurum’da hava soğuk olabilir. Gece dışarı çıkarken mont, atkı veya şal getirmenizi; araçta yedek bir parça bulundurmanızı tavsiye ederiz."
+      "answer": "Ocak ayında Erzurum’da hava soğuk olabilir; mont veya şal getirmenizi öneririz."
     },
     {
       "question": "Konaklama önerisi var mı?",
-      "answer": "Şehir dışından gelen misafirlerimiz için Palandöken ve şehir merkezindeki otellere kısa sürede ulaşım mümkündür. Konaklama planınız için bize ulaşabilirsiniz; yardımcı olmaktan memnuniyet duyarız."
+      "answer": "Şehir dışından gelen misafirlerimiz için bize ulaşabilirsiniz; konaklama konusunda yardımcı olmaktan memnuniyet duyarız."
     }
   ],
   "faqsByEvent": {
     "event-wedding": [
       {
         "question": "Kıyafet kodu nedir?",
-        "answer": "Şık ve resmî davet kıyafeti rica ediyoruz. Takım elbise veya abiye/elbise uygun olur; akşam boyunca rahat edeceğiniz ayakkabıları tercih edin."
+        "answer": "Şık ve resmî davet kıyafeti rica ediyoruz. Kadınlar için elbise veya abiye, erkekler için takım elbise uygun olur."
+      },
+      {
+        "question": "Çocuklar katılabilir mi?",
+        "answer": "Evet, çocuklarımızı da aramızda görmekten mutluluk duyarız."
       },
       {
         "question": "Otopark var mı?",
-        "answer": "Armada Düğün ve Kongre Salonu çevresinde misafir otoparkı mevcuttur. Navigasyon için sitedeki harita bağlantısını kullanabilirsiniz."
+        "answer": "Etkinlik mekânlarında misafir otoparkı bulunmaktadır."
       },
       {
         "question": "Hava durumu için ne bilmeliyim?",
-        "answer": "Akşam saatlerinde serin olabilir; ince bir mont veya şal yanınızda olsun. Karşılama 18.00’de başlıyor, tören ve yemek programımız sitede güncel olarak yer alıyor."
+        "answer": "Ocak ayında Erzurum’da hava soğuk olabilir; mont veya şal getirmenizi öneririz."
+      },
+      {
+        "question": "Konaklama önerisi var mı?",
+        "answer": "Şehir dışından gelen misafirlerimiz için bize ulaşabilirsiniz; konaklama konusunda yardımcı olmaktan memnuniyet duyarız."
       }
     ],
     "event-kina": [
       {
+        "question": "Kına gecesine kimler katılabilir?",
+        "answer": "Kına gecesi ailemiz ve yakın dostlarımız için düzenlenmektedir; davetiyenizdeki bilgiler geçerlidir."
+      },
+      {
+        "question": "Kıyafet kodu nedir?",
+        "answer": "Şık ve rahat kıyafetler uygundur; dans ve oturma için ayakkabı seçiminize dikkat edebilirsiniz."
+      },
+      {
         "question": "Akşam ne zaman başlıyor?",
-        "answer": "Kına gecesi karşılamamız 18.00’de başlıyor. Kına töreni 20.00, eğlence ve dans 20.30 civarında devam ediyor; sizi biraz erken görmek bizi mutlu eder."
+        "answer": "Kına gecesi karşılamamız 18.00’de başlıyor; kına töreni 20.00 civarında."
       }
     ],
     "event-gelin-cikarma": [
       {
         "question": "Sabah saat kaçta başlıyor?",
-        "answer": "Gelin çıkarma hazırlıkları 09.00’de başlıyor. Konvoy 09.30’da hareket ediyor; adres bilgisi için ‘Mekân’ bölümüne ve haritaya bakabilirsiniz."
+        "answer": "Gelin çıkarma hazırlıkları 10.00’de başlıyor; konvoy 11.00’de hareket ediyor."
       },
       {
         "question": "Yolculuk için hazırlık gerekli mi?",
-        "answer": "Konvoy sırasında sokakta kısa süre bekleyebilirsiniz; sıcak ve rahat kıyafet, uygun ayakkabı ve şarjı dolu telefon yeterli. Sesli tebrikler ve alkışlar her zaman hoş karşılanır."
+        "answer": "Sıcak ve rahat kıyafet, uygun ayakkabı ve şarjı dolu telefon yeterli."
+      },
+      {
+        "question": "Aileler nereye gelecek?",
+        "answer": "Toplanma adresi sitedeki ‘Mekân’ bölümünde ve haritada yer alıyor: Yunus Emre Mah. Hürmet Sok. Doğuşehir Sitesi A Blok, Kayakyolu, Erzurum."
       }
     ]
   }
