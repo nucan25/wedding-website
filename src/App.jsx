@@ -67,16 +67,15 @@ function App() {
         activeEventId={activeEventId}
         onSelectEvent={setActiveEventId}
       />
-      <div className="section-shell pb-6 pt-10 sm:pb-8 lg:pt-16">
-        <div className="mx-auto max-w-5xl">
-          <Countdown
-            key={activeEvent.id}
-            id={`countdown-${activeEvent.id}`}
-            targetDate={activeEvent.date.getTime()}
-            eventTitle={activeEvent.title}
-          />
-        </div>
-      </div>
+      <Countdown
+        key={activeEvent.id}
+        id={`countdown-${activeEvent.id}`}
+        targetDate={activeEvent.date.getTime()}
+        eventTitle={activeEvent.title}
+        heading={
+          activeEvent.id === 'event-wedding' ? 'Düğün için kalan süre' : undefined
+        }
+      />
       <Story activeEventId={activeEvent.id} />
       <Program activeEvent={activeEvent} />
       <Venue activeEvent={activeEvent} />

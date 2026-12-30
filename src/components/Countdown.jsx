@@ -18,8 +18,9 @@ function getTimeLeft(targetDate) {
   };
 }
 
-function Countdown({ targetDate, eventTitle = 'Etkinlik', id = 'countdown' }) {
+function Countdown({ targetDate, eventTitle = 'Etkinlik', heading, id = 'countdown' }) {
   const [timeLeft, setTimeLeft] = useState(() => getTimeLeft(targetDate));
+  const headingText = heading ?? `${eventTitle} için kalan süre`;
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -46,8 +47,8 @@ function Countdown({ targetDate, eventTitle = 'Etkinlik', id = 'countdown' }) {
           </motion.div>
         ) : (
           <>
-            <p className="text-center text-xs font-medium uppercase tracking-[0.24em] text-[#685d58]">
-              {eventTitle} için kalan süre
+            <p className="text-center text-sm font-medium tracking-[0.12em] text-[#685d58] sm:text-base">
+              {headingText}
             </p>
             <div className="mt-8 grid grid-cols-2 gap-4 text-center sm:grid-cols-4">
               {[
